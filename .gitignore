@@ -1,0 +1,6 @@
+# .env contains real credentials — never commit
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
